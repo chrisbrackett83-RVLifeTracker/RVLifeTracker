@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90" fill="none">
+  <!--
+    Orange outline icon: mountain peaks (left) + RV/building structure (right)
+    with two rectangular window cutouts at the base.
+    Stroke-only style matching the original favicon.
+  -->
+  <path
+    d="M6,82
+       L6,62
+       L18,36
+       L28,52
+       L40,26
+       L52,50
+       L62,38
+       L76,38
+       L76,62
+       L94,62
+       L94,82
+       Z"
+    fill="none"
+    stroke="#f97316"
+    stroke-width="7"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  />
+  <!-- Two windows in the RV/building base -->
+  <rect x="62" y="66" width="11" height="10" rx="1" fill="#f97316"/>
+  <rect x="78" y="66" width="11" height="10" rx="1" fill="#f97316"/>
+  <!-- White cutouts to make windows appear hollow -->
+  <rect x="64" y="68" width="7" height="6" fill="white"/>
+  <rect x="80" y="68" width="7" height="6" fill="white"/>
+</svg>

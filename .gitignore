@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+
+# Local database and uploads
+*.sqlite
+*.sqlite-*
+server/data.sqlite
+server/data.sqlite-*
+server/uploads/
+backups/
+
+# Logs and local debug output
+*.log
+server_out.txt
+vite_out.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temp scripts
+_tmp_*.mjs
+_tmp_*.js
+*.tmp
